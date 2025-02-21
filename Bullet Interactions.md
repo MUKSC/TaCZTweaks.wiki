@@ -9,7 +9,7 @@ There are 2 types of bullet interactions: `block` and `entity`, which are specif
 
 ## Block Interactions
 In block interactions, you can make bullets pierce/break certain blocks.
-```json
+```json5
 {
     "type": "block",
     // Specifies the targets for this interaction
@@ -160,7 +160,7 @@ In block interactions, you can make bullets pierce/break certain blocks.
 
 ## Entity Interactions
 In entity interactions, you can make bullets pierce certain entities.
-```json
+```json5
 {
     "type": "entity",
     // Specifies the targets for this interaction

@@ -9,7 +9,7 @@ There are 3 types of bullet sounds: `block`, `entity` and `whizz`, which are spe
 
 ## Block Sounds
 In block sounds, you can make bullets play sounds on different situations.
-```json
+```json5
 {
     "type": "block",
     // Specifies the targets for this sounds
@@ -77,7 +77,7 @@ In block sounds, you can make bullets play sounds on different situations.
 
 ## Entity Sounds
 In entity sounds, you can make bullets play sounds on different situations.
-```json
+```json5
 {
     "type": "entity",
     // Specifies the targets for this sounds
@@ -145,7 +145,7 @@ In entity sounds, you can make bullets play sounds on different situations.
 
 ## Whizz Sounds
 In whizz sounds, you can make bullets play sounds when they pass by a player.
-```json
+```json5
 {
     "type": "whizz",
     // Specifies the targets for this sounds
