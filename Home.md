@@ -1,1 +1,1 @@
-Welcome to the TaCZTweaks wiki!
+Welcome to the TaCZ Tweaks wiki!
