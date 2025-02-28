@@ -121,7 +121,9 @@ In block interactions, you can make bullets pierce/break certain blocks.
         // Can be omitted and defaults to 1.0
         "damage_multiplier": 1.0,
 
-        // With the "count" pierce type, bullets will pierce a certain amount of time
+        // With the "count" pierce type, bullets will pierce *one less time* than the specified amount
+        // Meaning the value of 1 will NOT pierce, and the value of 2 will pierce only once
+        // This awkwardness is to maintain consistency with how TaCZ treats their "pierce" value
         "type": "count",
         "count": 3,
         // Whether it requires the block to be broken in order to pierce or not
@@ -239,7 +241,9 @@ In entity interactions, you can make bullets pierce certain entities.
         // Can be omitted and defaults to 1.0
         "damage_multiplier": 1.0,
 
-        // With the "count" pierce type, bullets will pierce a certain amount of time
+        // With the "count" pierce type, bullets will pierce *one less time* than the specified amount
+        // Meaning the value of 1 will NOT pierce, and the value of 2 will pierce only once
+        // This awkwardness is to maintain consistency with how TaCZ treats their "pierce" value
         "type": "count",
         "count": 3,
         // Whether it requires the entity to be killed in order to pierce or not
