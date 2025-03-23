@@ -63,6 +63,7 @@ In block sounds, you can make bullets play sounds on different situations.
     // All of the following 3 have the same data structure
     // Specifies the sound to play on the corresponding situation
     // Can be omitted and there will be no sound for it
+    // Note: If the bullet pierces, the "pierce" sound will play instead of the "hit" sound
     "hit": ...,
     "pierce": ...,
     "break": {
@@ -131,6 +132,7 @@ In entity sounds, you can make bullets play sounds on different situations.
     // All of the following 3 have the same data structure
     // Specifies the sound to play on the corresponding situation
     // Can be omitted and there will be no sound for it
+    // Note: If the bullet pierces, the "pierce" sound will play instead of the "hit" sound
     "hit": ...,
     "pierce": ...,
     "kill": {
