@@ -2,7 +2,7 @@ Using bullet sounds, you can add various sounds to bullets.
 In order to define a bullet sound, you need to create a data pack for it.  
 If you don't know how to make a data pack, please refer to other resources such as [Minecraft Wiki](https://minecraft.wiki/w/Data_pack).
 
-Each bullet sounds must be defined in a directory named `bullet_sounds`.  
+Each bullet sound must be defined in a directory named `bullet_sounds`.  
 For example: `data/example/bullet_sounds/example_sounds.json`  
 
 There are 3 types of bullet sounds: `block`, `entity` and `whizz`, which are specified by the `type` field.

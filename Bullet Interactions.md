@@ -2,7 +2,7 @@ Using bullet interactions, you can customize how bullets will interact with bloc
 In order to define a bullet interaction, you need to create a data pack for it.  
 If you don't know how to make a data pack, please refer to other resources such as [Minecraft Wiki](https://minecraft.wiki/w/Data_pack).
 
-Each bullet interactions must be defined in a directory named `bullet_interactions`.  
+Each bullet interaction must be defined in a directory named `bullet_interactions`.  
 For example: `data/example/bullet_interactions/example_interaction.json`  
 
 There are 2 types of bullet interactions: `block` and `entity`, which are specified by the `type` field.
