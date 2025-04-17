@@ -70,6 +70,15 @@ In block interactions, you can make bullets pierce/break certain blocks.
         // With the "count" block break type, bullets will break blocks after a certain number of hits
         "type": "count",
         "count": 3,
+        // Determines the range of hardness values for blocks this interaction can break
+        // Can be omitted and defaults to unlimited
+        "hardness": {
+            "min": 0,
+            "max": 10
+        },
+        // Determines the mining level for blocks this interaction can break
+        // Can be omitted and defaults to null, which can break anything
+        "tier": "minecraft:netherite",
         // Whether the block will drop or not
         // Can be omitted and defaults to false
         "drop": false,
@@ -82,6 +91,15 @@ In block interactions, you can make bullets pierce/break certain blocks.
         // If set to false, you need to deal enough damage to one-shot blocks
         // Can be omitted and defaults to true
         "accumulate": true,
+        // Determines the range of hardness values for blocks this interaction can break
+        // Can be omitted and defaults to unlimited
+        "hardness": {
+            "min": 0,
+            "max": 10
+        },
+        // Determines the mining level for blocks this interaction can break
+        // Can be omitted and defaults to null, which can break anything
+        "tier": "minecraft:netherite",
         // Whether the block will drop or not
         // Can be omitted and defaults to false
         "drop": false,
@@ -99,6 +117,15 @@ In block interactions, you can make bullets pierce/break certain blocks.
         // If set to false, you need to deal enough damage to one-shot blocks
         // Can be omitted and defaults to true
         "accumulate": true,
+        // Determines the range of hardness values for blocks this interaction can break
+        // Can be omitted and defaults to unlimited
+        "hardness": {
+            "min": 0,
+            "max": 10
+        },
+        // Determines the mining level for blocks this interaction can break
+        // Can be omitted and defaults to null, which can break anything
+        "tier": "minecraft:netherite",
         // Whether the block will drop or not
         // Can be omitted and defaults to false
         "drop": false
