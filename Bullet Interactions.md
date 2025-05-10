@@ -67,6 +67,21 @@ In block interactions, you can make bullets pierce/break certain blocks.
         // With the "never" block break type, bullets will never break blocks
         "type": "never",
 
+        // With the "instant" block break type, bullets will break blocks instantly
+        "type": "instant",
+        // Determines the range of hardness values for blocks this interaction can break
+        // Can be omitted and defaults to unlimited
+        "hardness": {
+            "min": 0,
+            "max": 10
+        },
+        // Determines the mining level for blocks this interaction can break
+        // Can be omitted and defaults to null, which can break anything
+        "tier": "minecraft:netherite",
+        // Whether the block will drop or not
+        // Can be omitted and defaults to false
+        "drop": false,
+
         // With the "count" block break type, bullets will break blocks after a certain number of hits
         "type": "count",
         "count": 3,
