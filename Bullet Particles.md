@@ -115,7 +115,9 @@ In block particles, you can make bullets emit particles on different situations.
         // Can be omitted and defaults to 0.0
         "speed": 0.0,
         // Can be omitted and defaults to 1
-        "count": 1
+        "count": 1,
+        // Can be omitted and defaults to false
+        "force": false
     }
 }
 ```
@@ -227,7 +229,9 @@ In entity particles, you can make bullets emit particles on different situations
         // Can be omitted and defaults to 0.0
         "speed": 0.0,
         // Can be omitted and defaults to 1
-        "count": 1
+        "count": 1,
+        // Can be omitted and defaults to false
+        "force": false
     }
 }
 ```
