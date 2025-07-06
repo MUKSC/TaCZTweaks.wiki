@@ -1,3 +1,22 @@
+## Value Range
+```json5
+{
+    // Exact value
+    "min": 3.0,
+    "max": 3.0,
+
+    // Closed-ended range
+    "min": 0.0,
+    "max": 5.0,
+
+    // Open-ended range with no upper bound
+    "min": 0.0,
+
+    // Open-ended range with no lower bound
+    "max": 5.0
+}
+```
+
 ## Target
 ```json5
 {
@@ -44,30 +63,19 @@
     "match": "gun",
     "regex": "tacz:scar_.+",
 
-    // In the "damage" target type, you specify a range of damage
+    // In the "damage" target type, you specify a range of damage (see "Value Range")
     // This always refers to the current damage of the bullet, rather than the damage on the specs
     "type": "damage",
     "values": [
-        // Ranged value, you can also omit the other side to make it an open-ended range
-        {
-            "min": 5.0,
-            "max": 10.0
-        },
-        // Exact value
-        {
-            "min": 3.0,
-            "max": 3.0
-        }
+        ...
     ],
 
-    // In the "speed" target type, you specify a range of speed
+    // In the "speed" target type, you specify a range of speed (see "Value Range")
     // This always refers to the current speed of the bullet, rather than the speed on the specs
     // As a reference, Glock has a speed value of 150
     "type": "speed",
     "values": [
-        {
-            "min": 10.0
-        }
+        ...
     ]
 }
 ```
@@ -120,12 +128,9 @@
     "type": "tier",
     "tier": "minecraft:netherite",
 
-    // In the "hardness" block target type, you specify a range of hardness values
+    // In the "hardness" block target type, you specify a range of hardness values (see "Value Range")
     "type": "hardness",
-    "range": {
-        "min": 0.0,
-        "max": 10.0
-    }
+    "range": ...
 }
 ```
 
@@ -173,27 +178,18 @@
     "type": "regex",
     "regex": ".+zombie.+",
 
-    // In the "health" entity target type, you specify a range of health value
+    // In the "health" entity target type, you specify a range of health value (see "Value Range")
     // You can specify either "raw" or "percentage" in the "unit" field to change the unit
     "type": "health",
     "unit": "raw",
-    "range": {
-        "min": 0.0,
-        "max": 10.0
-    },
+    "range": ...,
 
-    // In the "armor" entity target type, you specify a range of armor values
+    // In the "armor" entity target type, you specify a range of armor values (see "Value Range")
     "type": "armor",
-    "range": {
-        "min": 0.0,
-        "max": 10.0
-    },
+    "range": ...,
 
-    // In the "armor_toughness" entity target type, you specify a range of armor toughness values
+    // In the "armor_toughness" entity target type, you specify a range of armor toughness values (see "Value Range")
     "type": "armor_toughness",
-    "range": {
-        "min": 0.0,
-        "max": 10.0
-    }
+    "range": ...
 }
 ```
