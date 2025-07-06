@@ -90,7 +90,16 @@ In block particles, you can make bullets emit particles on different situations.
         "count": 1,
         // Can be omitted and defaults to false
         "force": false
-    }
+    },
+    // Specifies the priority of this particle
+    // If multiple particles share the same priority, they are prioritized in this order:
+    //   1. Those with both `target` and `blocks` specified
+    //   2. Those with only `target` specified
+    //   3. Those with only `blocks` specified
+    //   4. Those with neither specified
+    // Beyond these criteria, the final ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```
 
@@ -179,6 +188,15 @@ In entity particles, you can make bullets emit particles on different situations
         "count": 1,
         // Can be omitted and defaults to false
         "force": false
-    }
+    },
+    // Specifies the priority of this particle
+    // If multiple particles share the same priority, they are prioritized in this order:
+    //   1. Those with both `target` and `entities` specified
+    //   2. Those with only `target` specified
+    //   3. Those with only `entities` specified
+    //   4. Those with neither specified
+    // Beyond these criteria, the final ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```

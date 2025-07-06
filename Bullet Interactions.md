@@ -133,7 +133,16 @@ In block interactions, you can make bullets pierce/break certain blocks.
         // Whether the `pierce` value is consumed after piercing or not
         // Can be omitted and defaults to false
         "consume": false
-    }
+    },
+    // Specifies the priority of this interaction
+    // If multiple interactions share the same priority, they are prioritized in this order:
+    //   1. Those with both `target` and `blocks` specified
+    //   2. Those with only `target` specified
+    //   3. Those with only `blocks` specified
+    //   4. Those with neither specified
+    // Beyond these criteria, the final ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```
 
@@ -227,6 +236,15 @@ In entity interactions, you can make bullets pierce certain entities.
         // Whether the `pierce` value is consumed after piercing or not
         // Can be omitted and defaults to false
         "consume": false
-    }
+    },
+    // Specifies the priority of this interaction
+    // If multiple interactions share the same priority, they are prioritized in this order:
+    //   1. Those with both `target` and `entities` specified
+    //   2. Those with only `target` specified
+    //   3. Those with only `entities` specified
+    //   4. Those with neither specified
+    // Beyond these criteria, the final ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```

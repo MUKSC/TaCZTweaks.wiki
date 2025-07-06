@@ -45,7 +45,16 @@ In block sounds, you can make bullets play sounds on different situations.
         "volume": 1.0,
         // Can be omitted and defaults to 1.0
         "pitch": 1.0
-    }
+    },
+    // Specifies the priority of this sound
+    // If multiple sounds share the same priority, they are prioritized in this order:
+    //   1. Those with both `target` and `entities` specified
+    //   2. Those with only `target` specified
+    //   3. Those with only `entities` specified
+    //   4. Those with neither specified
+    // Beyond these criteria, the final ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```
 
@@ -90,7 +99,16 @@ In entity sounds, you can make bullets play sounds on different situations.
         "volume": 1.0,
         // Can be omitted and defaults to 1.0
         "pitch": 1.0
-    }
+    },
+    // Specifies the priority of this sound
+    // If multiple sounds share the same priority, they are prioritized in this order:
+    //   1. Those with both `target` and `entities` specified
+    //   2. Those with only `target` specified
+    //   3. Those with only `entities` specified
+    //   4. Those with neither specified
+    // Beyond these criteria, the final ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```
 
@@ -121,7 +139,11 @@ In whizz sounds, you can make bullets play sounds when they pass by a player.
                 "pitch": 1.0
             }
         }
-    ]
+    ],
+    // Specifies the priority of this sound
+    // If multiple sounds share the same priority, the ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```
 
@@ -151,6 +173,10 @@ In constant sounds, you can make bullets play sounds at a specified interval.
             // Can be omitted and defaults to 1.0
             "pitch": 1.0
         }
-    ]
+    ],
+    // Specifies the priority of this sound
+    // If multiple sounds share the same priority, the ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
 }
 ```
