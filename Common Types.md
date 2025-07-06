@@ -1,6 +1,31 @@
 ## Target
 ```json5
 {
+    // In the "all_of" target type, you specify other target types
+    // Matches if all of them are valid
+    "type": "all_of",
+    "terms": [
+        {
+            "type": ...
+        }
+    ],
+
+    // In the "any_of" target type, you specify other target types
+    // Matches if any of them is valid
+    "type": "any_of",
+    "terms": [
+        {
+            "type": ...
+        }
+    ],
+
+    // In the "inverted" target type, you specify other target type
+    // Matches if it doesn't match (in other words, it inverts the condition)
+    "type": "inverted",
+    "term":{
+        "type": ...
+    },
+
     // In the "gun" target type, you specify gun ids
     "type": "gun",
     "values": [
@@ -12,6 +37,12 @@
     "values": [
         "tacz:40mm"
     ],
+
+    // In the "regex" target type, you specify a regex pattern
+    // You can specify either "gun" or "ammo" in the "match" field to change the target
+    "type": "regex",
+    "match": "gun",
+    "regex": "minecraft:(?!blue_).+",
 
     // In the "damage" target type, you specify a range of damage
     // This always refers to the current damage of the bullet, rather than the damage on the specs
