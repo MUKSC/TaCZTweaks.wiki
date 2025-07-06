@@ -13,9 +13,10 @@ In block sounds, you can make bullets play sounds on different situations.
 {
     "type": "block",
     // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
     "target": ...,
-    // Specifies the target blocks for this sounds
+    // Specifies the target blocks for this sounds, and matches if any one of them is valid
     // Accepts both block ids and block tags
     // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
     "blocks": [
@@ -45,9 +46,10 @@ In entity sounds, you can make bullets play sounds on different situations.
 {
     "type": "entity",
     // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
     "target": ...,
-    // Specifies the target entities for this sounds
+    // Specifies the target entities for this sounds, and matches if any one of them is valid
     // Accepts both entity ids and entity tags
     // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
     "entities": [
@@ -77,6 +79,7 @@ In whizz sounds, you can make bullets play sounds when they pass by a player.
 {
     "type": "whizz",
     // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
     "target": ...,
     // Specifies the sounds to play based on the distance
@@ -102,6 +105,7 @@ In constant sounds, you can make bullets play sounds at a specified interval.
 {
     "type": "constant",
     // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
     "target": ...,
     // Specifies the tick interval to play sounds

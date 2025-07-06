@@ -13,9 +13,10 @@ In block interactions, you can make bullets pierce/break certain blocks.
 {
     "type": "block",
     // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "target": ...,
-    // Specifies the target blocks for this interaction
+    // Specifies the target blocks for this interaction, and matches if any one of them is valid
     // Accepts both block ids and block tags
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "blocks": [
@@ -169,9 +170,10 @@ In entity interactions, you can make bullets pierce certain entities.
 {
     "type": "entity",
     // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "target": ...,
-    // Specifies the target entities for this interaction
+    // Specifies the target entities for this interaction, and matches if any one of them is valid
     // Accepts both entity ids and entity tags
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "entities": [
