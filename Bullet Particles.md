@@ -17,11 +17,15 @@ In block particles, you can make bullets emit particles on different situations.
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
     "target": ...,
     // Specifies the target blocks for this particles, and matches if any one of them is valid
-    // Accepts both block ids and block tags
+    // Accepts block ids, block tags, or any of the "Block Target" types (see the "Common Types" page)
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
     "blocks": [
         "minecraft:stone",
-        "#forge:glass"
+        "#forge:glass",
+        {
+            "type": "regex",
+            "range": "tacz:.+"
+        }
     ],
     // All of the following 3 have the same data structure
     // Specifies the particle to emit on the corresponding situation
@@ -95,11 +99,18 @@ In entity particles, you can make bullets emit particles on different situations
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
     "target": ...,
     // Specifies the target entities for this particles, and matches if any one of them is valid
-    // Accepts both entity ids and entity tags
+    // Accepts entity ids, entity tags, or any of the "Entity Target" types (see the "Common Types" page)
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
     "entities": [
         "minecraft:creeper",
-        "#minecraft:skeletons"
+        "#minecraft:skeletons",
+        {
+            "type": "health",
+            "unit": "raw",
+            "range": {
+                "max": 5.0
+            }
+        }
     ],
     /// All of the following 3 have the same data structure
     // Specifies the particle to emit on the corresponding situation

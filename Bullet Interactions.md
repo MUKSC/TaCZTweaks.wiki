@@ -17,11 +17,15 @@ In block interactions, you can make bullets pierce/break certain blocks.
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "target": ...,
     // Specifies the target blocks for this interaction, and matches if any one of them is valid
-    // Accepts both block ids and block tags
+    // Accepts block ids, block tags, or any of the "Block Target" types (see the "Common Types" page)
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "blocks": [
         "minecraft:stone",
-        "#forge:glass"
+        "#forge:glass",
+        {
+            "type": "regex",
+            "regex": "tacz:.+"
+        }
     ],
     // Specifies when and how bullets destroy blocks
     // The "dynamic_damage" type is the one you will use the most
@@ -174,11 +178,18 @@ In entity interactions, you can make bullets pierce certain entities.
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "target": ...,
     // Specifies the target entities for this interaction, and matches if any one of them is valid
-    // Accepts both entity ids and entity tags
+    // Accepts entity ids, entity tags, or any of the "Entity Target" types (see the "Common Types" page)
     // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
     "entities": [
         "minecraft:creeper",
-        "#minecraft:skeletons"
+        "#minecraft:skeletons",
+        {
+            "type": "health",
+            "unit": "raw",
+            "range": {
+                "max": 5.0
+            }
+        }
     ],
     // Specifies the damage modifier for this interaction
     "damage": {
