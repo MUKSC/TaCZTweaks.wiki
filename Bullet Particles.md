@@ -15,7 +15,12 @@ In block particles, you can make bullets emit particles on different situations.
     // Target, see the "Common Types" page
     // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
-    "target": ...,
+    "target": {
+        "type": "ammo",
+        "values": [
+            "tacz:40mm"
+        ]
+    },
     // Specifies the target blocks for this particles, and matches if any one of them is valid
     // Accepts block ids, block tags, or any of the "Block Target" types (see the "Common Types" page)
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
@@ -97,7 +102,12 @@ In entity particles, you can make bullets emit particles on different situations
     // Target, see the "Common Types" page
     // Accepts either a single object or a list of objects, and matches if any one of them is valid
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
-    "target": ...,
+    "target": {
+        "type": "ammo",
+        "values": [
+            "tacz:40mm"
+        ]
+    },
     // Specifies the target entities for this particles, and matches if any one of them is valid
     // Accepts entity ids, entity tags, or any of the "Entity Target" types (see the "Common Types" page)
     // Can be omitted and it will be used as a fallback, which will be used if no other particles are applicable
