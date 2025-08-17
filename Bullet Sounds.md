@@ -118,44 +118,6 @@ In entity sounds, you can make bullets play sounds on different situations.
 }
 ```
 
-## Whizz Sounds
-In whizz sounds, you can make bullets play sounds when they pass by a player.
-```json5
-{
-    "type": "whizz",
-    // Target, see the "Common Types" page
-    // Accepts either a single object or a list of objects, and matches if any one of them is valid
-    // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
-    "target": {
-        "type": "ammo",
-        "values": [
-            "tacz:40mm"
-        ]
-    },
-    // Specifies the sounds to play based on the distance
-    "sounds": [
-        {
-            // This sound will be played if the distance is smaller than this value
-            "threshold": 2.0,
-            "sound": {
-                "sound": "minecraft:block.amethyst_block.hit",
-                // Can be omitted and defaults to 1.0
-                "volume": 1.0,
-                // Can be omitted and defaults to 1.0
-                "pitch": 1.0,
-                // The distance that the sound will be broadcasted to other players
-                // Can be omitted and defaults to null (vanilla behaviour)
-                "range": 16.0
-            }
-        }
-    ],
-    // Specifies the priority of this sound
-    // If multiple sounds share the same priority, the ordering is undefined and depends on the game's load order
-    // Can be omitted and defaults to 0
-    "priority": 0
-}
-```
-
 ## Constant Sounds
 In constant sounds, you can make bullets play sounds at a specified interval.
 ```json5
@@ -184,6 +146,45 @@ In constant sounds, you can make bullets play sounds at a specified interval.
             // The distance that the sound will be broadcasted to other players
             // Can be omitted and defaults to null (vanilla behaviour)
             "range": 16.0
+        }
+    ],
+    // Specifies the priority of this sound
+    // If multiple sounds share the same priority, the ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
+}
+```
+
+## Whizz Sounds
+In whizz sounds, you can make bullets play sounds when they pass by a player.
+```json5
+{
+    "type": "whizz",
+    // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
+    // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
+    "target": {
+        "type": "ammo",
+        "values": [
+            "tacz:40mm"
+        ]
+    },
+    // Specifies the sounds to play based on the distance
+    "sounds": [
+        {
+            // This sound will be played if the distance is smaller than this value
+            "threshold": 2.0,
+            // Can be null to make it not play the sound
+            "sound": {
+                "sound": "minecraft:block.amethyst_block.hit",
+                // Can be omitted and defaults to 1.0
+                "volume": 1.0,
+                // Can be omitted and defaults to 1.0
+                "pitch": 1.0,
+                // The distance that the sound will be broadcasted to other players
+                // Can be omitted and defaults to null (vanilla behaviour)
+                "range": 16.0
+            }
         }
     ],
     // Specifies the priority of this sound
