@@ -76,7 +76,15 @@
     "type": "speed",
     "values": [
         ...
-    ]
+    ],
+
+    // Mathces if the gun has a silencer attached
+    "type": "silenced",
+
+    // In the "random_chance" target type, you specify a chance that this target will match
+    "type": "random_chance",
+    // The percentage in decimals
+    "chance": 0.5
 }
 ```
 
