@@ -89,7 +89,10 @@ In block particles, you can make bullets emit particles on different situations.
         // Can be omitted and defaults to 1
         "count": 1,
         // Can be omitted and defaults to false
-        "force": false
+        "force": false,
+        // The number of ticks that this particle will be emitted
+        // Can be omitted and defaults to 1
+        "duration": 1
     },
     // Specifies the priority of this particle
     // If multiple particles share the same priority, they are prioritized in this order:
@@ -187,7 +190,10 @@ In entity particles, you can make bullets emit particles on different situations
         // Can be omitted and defaults to 1
         "count": 1,
         // Can be omitted and defaults to false
-        "force": false
+        "force": false,
+        // The number of ticks that this particle will be emitted
+        // Can be omitted and defaults to 1
+        "duration": 1
     },
     // Specifies the priority of this particle
     // If multiple particles share the same priority, they are prioritized in this order:
