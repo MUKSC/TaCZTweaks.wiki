@@ -193,3 +193,67 @@ In whizz sounds, you can make bullets play sounds when they pass by a player.
     "priority": 0
 }
 ```
+
+## Airspace Sounds
+In airspace sounds, you can make bullets play sounds conditionally based on the surrounding environment.  
+This feature requires the [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) mod to work.
+```json5
+{
+    "type": "airspace",
+    // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
+    // Can be omitted and it will be used as a fallback, which will be used if no other sounds are applicable
+    "target": {
+        "type": "ammo",
+        "values": [
+            "tacz:40mm"
+        ]
+    },
+    // Specifies the environment which the sounds is allowed to be played
+    // Indicates how much of the sound got reflected back to the player
+    // Higher value generally means less obstructive environment
+    // Can be omitted and defaults to unlimited
+    "airspace": {
+        "min": 0.0,
+        "max": 10.0
+    },
+    // Specifies the environment which the sounds is allowed to be played
+    // Indicates how occluded the sound was to the player
+    // Higher value means more muffled sound
+    // Can be omitted and defaults to unlimited
+    "occlusion": {
+        "min": 0.0,
+        "max": 10.0
+    },
+    // Specifies the environment which the sounds is allowed to be played
+    // Indicates how reflective/echoey the sound was to the player
+    // Higher value generally means more closed environment
+    // Can be omitted and defaults to unlimited
+    "reflectivity": {
+        "min": 0.0,
+        "max": 10.0
+    },
+    // Specifies the sounds to play based on the distance
+    "sounds": [
+        {
+            // This sound will be played if the distance is smaller than this value
+            "threshold": 2.0,
+            // Can be null to make it not play the sound
+            "sound": {
+                "sound": "minecraft:block.amethyst_block.hit",
+                // Can be omitted and defaults to 1.0
+                "volume": 1.0,
+                // Can be omitted and defaults to 1.0
+                "pitch": 1.0,
+                // The distance that the sound will be broadcasted to other players
+                // Can be omitted and defaults to null (vanilla behaviour)
+                "range": 16.0
+            }
+        }
+    ],
+    // Specifies the priority of this sound
+    // If multiple sounds share the same priority, the ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
+}
+```
