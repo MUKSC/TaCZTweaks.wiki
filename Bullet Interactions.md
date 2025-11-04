@@ -5,10 +5,10 @@ If you don't know how to make a data pack, please refer to other resources such 
 Each bullet interaction must be defined in a directory named `bullet_interactions`.  
 For example: `data/example/bullet_interactions/example_interaction.json`  
 
-There are 2 types of bullet interactions: `block` and `entity`, which are specified by the `type` field.
+There are 3 types of bullet interactions: `block`, `entity` and `shield`, which are specified by the `type` field.
 
 ## Block Interactions
-In block interactions, you can make bullets pierce/break certain blocks.
+In block interactions, you can configure how a bullet behaves when hitting a block.
 ```json5
 {
     "type": "block",
@@ -147,7 +147,7 @@ In block interactions, you can make bullets pierce/break certain blocks.
 ```
 
 ## Entity Interactions
-In entity interactions, you can make bullets pierce certain entities.
+In entity interactions, you can configure how a bullet behaves when hitting an entity.
 ```json5
 {
     "type": "entity",
@@ -242,6 +242,78 @@ In entity interactions, you can make bullets pierce certain entities.
     //   1. Those with both `target` and `entities` specified
     //   2. Those with only `target` specified
     //   3. Those with only `entities` specified
+    //   4. Those with neither specified
+    // Beyond these criteria, the final ordering is undefined and depends on the game's load order
+    // Can be omitted and defaults to 0
+    "priority": 0
+}
+```
+
+## Shield Interactions
+In entity interactions, you can configure how shields handle a bullet when hitting.
+```json5
+{
+    "type": "shield",
+    // Target, see the "Common Types" page
+    // Accepts either a single object or a list of objects, and matches if any one of them is valid
+    // Can be omitted and it will be used as a fallback, which will be used if no other interactions are applicable
+    "target": {
+        "type": "gun",
+        "values": [
+            "tacz:m320"
+        ],
+    },
+    // Item prediate for the shield item
+    // Can be omitted and defaults to any
+    "predicate": ...,
+    // Specifies the damage modifier for this interaction
+    "damage": {
+        // Reduces the damage by this value
+        // Can be omitted and defaults to 0.0
+        "falloff": 0.0,
+        // Multiplies the damage by this value
+        // Can be omitted and defaults to 1.0,
+        "multiplier": 1.0,
+    },
+    // Specifies the shield disabling behaviour
+    "disable": {
+        // Duration in ticks
+        // Can be omitted and defaults to 100 (same as the axe)
+        "duration": 100,
+        // Chance of disabling
+        // Can be omitted and defaults to 1.0
+        "chance": 1.0,
+        // Whether to only disables the shield if it actually managed to block some damage
+        // Can be omitted and defaults to true
+        "conditional": true
+    },
+    // Specifies the durability damage to the shield
+    "durability": {
+        // Deals a fixed damage to the shield
+        "type": "fixed_damage",
+        // Damage to the durability
+        "damage": 1,
+        // Whether to only damages the shield if it actually managed to block some damage
+        // Can be omitted and defaults to true
+        "conditional": true,
+
+        // Deals a dynamic damage to the shield depending on the damage
+        "type": "dynamic_damage",
+        // Modifies the damage by this value
+        // Can be omitted and defaults to 0
+        "modifier": 0,
+        // Multiplies the damage by this value
+        // Can be omitted and defaults to 1.0
+        "multiplier": 1.0,
+        // Whether to only damages the shield if it actually managed to block some damage
+        // Can be omitted and defaults to true
+        "conditional": true,
+    },
+    // Specifies the priority of this interaction
+    // If multiple interactions share the same priority, they are prioritized in this order:
+    //   1. Those with both `target` and `predicate` specified
+    //   2. Those with only `target` specified
+    //   3. Those with only `predicate` specified
     //   4. Those with neither specified
     // Beyond these criteria, the final ordering is undefined and depends on the game's load order
     // Can be omitted and defaults to 0
