@@ -63,6 +63,10 @@
     "match": "gun",
     "regex": "tacz:scar_.+",
 
+    // In the "predicate" target type, you specify an entity predicate for the bullet
+    "type": "predicate",
+    "predicate": ...,
+
     // In the "damage" target type, you specify a range of damage (see "Value Range")
     // This always refers to the current damage of the bullet, rather than the damage on the specs
     "type": "damage",
@@ -78,8 +82,20 @@
         ...
     ],
 
-    // Mathces if the gun has a silencer attached
+    // Matches if the gun has a silencer attached
     "type": "silenced",
+
+    // Matches if the bullet's burst index matches the `index` value
+    // The 'burst index' is the index of a bullet within a single burst firing sequence
+    "type": "burst_index",
+    // A value or a value range
+    "index": ...,
+
+    // Matches if the bullet's pellet index mathces the `index` value
+    // The 'pellet index' is the index of a bullet within a single shotgun fire
+    "type": "pellet_index",
+    // A value or a value range
+    "index": ...,
 
     // In the "random_chance" target type, you specify a chance that this target will match
     "type": "random_chance",
@@ -131,6 +147,10 @@
     // In the "regex" block target type, you specify a regex pattern
     "type": "regex",
     "regex": "minecraft:(?!blue_).+",
+
+    // In the "predicate" block target type, you specify a block predicate
+    "type": "predicate",
+    "predicate": ...,
 
     // In the "tier" block target type, you specify a mining level
     "type": "tier",
@@ -185,6 +205,10 @@
     // In the "regex" entity target type, you specify a regex pattern
     "type": "regex",
     "regex": ".+zombie.+",
+
+    // In the "predicate" entity target type, you specify an entity predicate
+    "type": "predicate",
+    "predicate": ...,
 
     // In the "health" entity target type, you specify a range of health value (see "Value Range")
     // You can specify either "raw" or "percentage" in the "unit" field to change the unit
