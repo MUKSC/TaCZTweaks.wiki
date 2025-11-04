@@ -97,6 +97,9 @@ In block interactions, you can configure how a bullet behaves when hitting a blo
         // The damage of the bullet will be multiplied by this amount after piercing
         // Can be omitted and defaults to 1.0
         "damage_multiplier": 1.0,
+        // Whether to render the bullet hole on piercing
+        // Can be omitted and defaults to false
+        "renderBulletHole": false,
 
         // With the "count" pierce type, bullets will pierce *one less time* than the specified amount
         // Meaning the value of 1 will NOT pierce, and the value of 2 will pierce only once
@@ -112,6 +115,9 @@ In block interactions, you can configure how a bullet behaves when hitting a blo
         // The damage of the bullet will be multiplied by this amount after piercing
         // Can be omitted and defaults to 1.0
         "damage_multiplier": 1.0,
+        // Whether to render the bullet hole on piercing
+        // Can be omitted and defaults to false
+        "renderBulletHole": false,
 
         // With the "damage" pierce type, bullets will pierce blocks as long as its damage is more than 0
         "type": "damage",
@@ -123,7 +129,10 @@ In block interactions, you can configure how a bullet behaves when hitting a blo
         "damage_falloff": 0.0,
         // The damage of the bullet will be multiplied by this amount after piercing
         // Can be omitted and defaults to 1.0
-        "damage_multiplier": 1.0
+        "damage_multiplier": 1.0,
+        // Whether to render the bullet hole on piercing
+        // Can be omitted and defaults to false
+        "renderBulletHole": false,
     },
     // Specifies how it interacts with the TaCZ' default `pierce` stats
     "gun_pierce": {
