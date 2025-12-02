@@ -51,6 +51,13 @@
         "tacz:m320"
     ],
 
+    // In the "category" target type, you specify gun categories
+    // "pistol", "sniper", "rifle", "shotgun", "smg", "rpg" and "mg"
+    "type": "category",
+    "values": [
+        "pistol"
+    ],
+
     // In the "ammo" target type, you specify ammo ids
     "type": "ammo",
     "values": [
