@@ -40,6 +40,14 @@ In block particles, you can make bullets emit particles on different situations.
     "hit": ...,
     "pierce": ...,
     "break": {
+        // Target, see the "Common Types" page
+        // Accepts either a single object or a list of objects, and matches if any one of them is valid
+        // Can be omitted and defaults to always match
+        "target": [],
+        // Specifies the target blocks for this particle, and matches if any one of them is valid
+        // Accepts block ids, block tags, or any of the "Block Target" types (see the "Common Types" page)
+        // Can be omitted and defaults to always match
+        "blocks": [],
         // Specifies the particle type, use the same format as `/particle` command
         // `%s` will be replaced with the ID of the block hit
         "particle": "minecraft:block %s",
@@ -142,6 +150,14 @@ In entity particles, you can make bullets emit particles on different situations
     "hit": ...,
     "pierce": ...,
     "kill": {
+        // Target, see the "Common Types" page
+        // Accepts either a single object or a list of objects, and matches if any one of them is valid
+        // Can be omitted and defaults to always match
+        "target": [],
+        // Specifies the target entities for this particles, and matches if any one of them is valid
+        // Accepts entity ids, entity tags, or any of the "Entity Target" types (see the "Common Types" page)
+        // Can be omitted and defaults to always match
+        "entities": [],
         // Specifies the particle type, use the same format as `/particle` command
         "particle": "minecraft:block minecraft:redstone_block",
         // Can be omitted and defaults to `~ ~ ~`

@@ -40,6 +40,14 @@ In block sounds, you can make bullets play sounds on different situations.
     "hit": ...,
     "pierce": ...,
     "break": {
+        // Target, see the "Common Types" page
+        // Accepts either a single object or a list of objects, and matches if any one of them is valid
+        // Can be omitted and defaults to always match
+        "target": [],
+        // Specifies the target blocks for this sounds, and matches if any one of them is valid
+        // Accepts block ids, block tags, or any of the "Block Target" types (see the "Common Types" page)
+        // Can be omitted and defaults to always match
+        "blocks": [],
         "sound": "minecraft:block.amethyst_block.hit",
         // Can be omitted and defaults to 1.0
         "volume": 1.0,
@@ -97,6 +105,14 @@ In entity sounds, you can make bullets play sounds on different situations.
     "hit": ...,
     "pierce": ...,
     "kill": {
+        // Target, see the "Common Types" page
+        // Accepts either a single object or a list of objects, and matches if any one of them is valid
+        // Can be omitted and defaults to always match
+        "target": [],
+        // Specifies the target entities for this sounds, and matches if any one of them is valid
+        // Accepts entity ids, entity tags, or any of the "Entity Target" types (see the "Common Types" page)
+        // Can be omitted and defaults to always match
+        "entities": [],
         "sound": "minecraft:block.amethyst_block.hit",
         // Can be omitted and defaults to 1.0
         "volume": 1.0,
@@ -138,6 +154,10 @@ In constant sounds, you can make bullets play sounds at a specified interval.
     // Specifies the sound to play
     "sounds": [
         {
+            // Target, see the "Common Types" page
+            // Accepts either a single object or a list of objects, and matches if any one of them is valid
+            // Can be omitted and defaults to always match
+            "target": [],
             "sound": "minecraft:item.firecharge.use",
             // Can be omitted and defaults to 1.0
             "volume": 1.0,
@@ -177,6 +197,10 @@ In whizz sounds, you can make bullets play sounds when they pass by a player.
             // Can be null to make it not play the sound
             // Accepts either a single object or a list of objects
             "sound": {
+                // Target, see the "Common Types" page
+                // Accepts either a single object or a list of objects, and matches if any one of them is valid
+                // Can be omitted and defaults to always match
+                "target": [],
                 "sound": "minecraft:block.amethyst_block.hit",
                 // Can be omitted and defaults to 1.0
                 "volume": 1.0,
@@ -242,6 +266,10 @@ This feature requires the [Sound Physics Remastered](https://modrinth.com/mod/so
             // Can be null to make it not play the sound
             // Accepts either a single object or a list of objects
             "sound": {
+                // Target, see the "Common Types" page
+                // Accepts either a single object or a list of objects, and matches if any one of them is valid
+                // Can be omitted and defaults to always match
+                "target": [],
                 "sound": "minecraft:block.amethyst_block.hit",
                 // Can be omitted and defaults to 1.0
                 "volume": 1.0,
