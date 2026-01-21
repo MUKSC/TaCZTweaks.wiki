@@ -40,6 +40,10 @@ In block interactions, you can configure how a bullet behaves when hitting a blo
 
         // With the "instant" block break type, bullets will break blocks instantly
         "type": "instant",
+        // Specifies the block state after the block is broken
+        // Uses the same format as the /setblock command
+        // Can be omitted and defaults to minecraft:air
+        "replace_with": "minecraft:air",
         // Whether the block will drop or not
         // Can be omitted and defaults to false
         "drop": false,
@@ -47,6 +51,10 @@ In block interactions, you can configure how a bullet behaves when hitting a blo
         // With the "count" block break type, bullets will break blocks after a certain number of hits
         "type": "count",
         "count": 3,
+        // Specifies the block state after the block is broken
+        // Uses the same format as the /setblock command
+        // Can be omitted and defaults to minecraft:air
+        "replace_with": "minecraft:air",
         // Whether the block will drop or not
         // Can be omitted and defaults to false
         "drop": false,
@@ -59,6 +67,10 @@ In block interactions, you can configure how a bullet behaves when hitting a blo
         // If set to false, you need to deal enough damage to one-shot blocks
         // Can be omitted and defaults to true
         "accumulate": true,
+        // Specifies the block state after the block is broken
+        // Uses the same format as the /setblock command
+        // Can be omitted and defaults to minecraft:air
+        "replace_with": "minecraft:air",
         // Whether the block will drop or not
         // Can be omitted and defaults to false
         "drop": false,
@@ -76,6 +88,10 @@ In block interactions, you can configure how a bullet behaves when hitting a blo
         // If set to false, you need to deal enough damage to one-shot blocks
         // Can be omitted and defaults to true
         "accumulate": true,
+        // Specifies the block state after the block is broken
+        // Uses the same format as the /setblock command
+        // Can be omitted and defaults to minecraft:air
+        "replace_with": "minecraft:air",
         // Whether the block will drop or not
         // Can be omitted and defaults to false
         "drop": false
