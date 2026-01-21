@@ -175,6 +175,7 @@ In whizz sounds, you can make bullets play sounds when they pass by a player.
             // This sound will be played if the distance is smaller than this value
             "threshold": 2.0,
             // Can be null to make it not play the sound
+            // Accepts either a single object or a list of objects
             "sound": {
                 "sound": "minecraft:block.amethyst_block.hit",
                 // Can be omitted and defaults to 1.0
@@ -239,6 +240,7 @@ This feature requires the [Sound Physics Remastered](https://modrinth.com/mod/so
             // This sound will be played if the distance is smaller than this value
             "threshold": 2.0,
             // Can be null to make it not play the sound
+            // Accepts either a single object or a list of objects
             "sound": {
                 "sound": "minecraft:block.amethyst_block.hit",
                 // Can be omitted and defaults to 1.0
